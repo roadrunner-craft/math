@@ -1,9 +1,9 @@
-use serde::{Deserialize, Serialize};
 use std::convert::From;
 use std::iter;
 use std::time::SystemTime;
 
-#[derive(Copy, Clone, Default, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[derive(Copy, Clone, Default, Debug, PartialEq, Eq)]
+#[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 pub struct Seed(pub u32);
 
 impl Seed {

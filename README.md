@@ -11,6 +11,8 @@ Add the crate as a git dependency:
 math = { git = "https://github.com/roadrunner-craft/math" }
 ```
 
+The `serde` feature is enabled by default and provides `Serialize` and `Deserialize` for `Vector3` and `Seed`. To build without Serde, set `default-features = false` on the `math` dependency.
+
 ## Usage
 
 Vectors and quaternions:
